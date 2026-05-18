@@ -1,0 +1,24 @@
+每日消息 Agent - Vercel 修复版
+
+最简单使用方法：
+1. 解压 news-agent-web-fixed.zip
+2. 进入解压后的 news-agent-web-fixed 文件夹
+3. 把里面所有内容上传到 GitHub 仓库根目录
+4. Vercel 会自动重新部署
+
+必须看到这些在 GitHub 仓库首页：
+- app 文件夹
+- lib 文件夹
+- public 文件夹
+- package.json
+- next.config.mjs
+- tsconfig.json
+- README.md
+
+注意：
+不要只上传 zip 压缩包。
+不要只上传外层文件夹。
+要上传文件夹里面的全部内容。
+
+如果你想最省事：
+可以新建一个 GitHub 仓库 news-agent-web-fixed，然后上传本包内容，再在 Vercel 里 Import 这个新仓库。
